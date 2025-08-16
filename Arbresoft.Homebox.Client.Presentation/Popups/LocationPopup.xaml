@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<toolkit:Popup xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+               xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+               xmlns:viewModels="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+               xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+               x:Class="Arbresoft.Homebox.Client.Presentation.Popups.LocationPopup"
+               x:DataType="viewModels:LocationPopupViewModel">
+
+    <VerticalStackLayout Padding="10">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="5*" />
+            </Grid.ColumnDefinitions>
+            <Label 
+                Text="Id:" 
+                FontAttributes="Bold" 
+                Grid.Column="0"
+                Grid.Row="0"/>
+            <Label 
+                Text="{Binding Node.Id}"
+                Grid.Column="1"
+                Grid.Row="0"/>
+
+            <Label 
+                Text="Name:" 
+                FontAttributes="Bold" 
+                Grid.Column="0"
+                Grid.Row="1"/>
+            <Label 
+                Text="{Binding Node.Name}"
+                Grid.Column="1"
+                Grid.Row="1"/>
+            
+            <Label 
+                Text="Type:" 
+                FontAttributes="Bold" 
+                Grid.Column="0"
+                Grid.Row="2"/>
+            <Label 
+                Text="{Binding Node.Type}"
+                Grid.Column="1"
+                Grid.Row="2"/>
+        </Grid>
+        <Button Text="Add sublocation" 
+                Margin="10" 
+                Command="{Binding AddLocationCommand}"
+                IsVisible="{Binding IsLocation}"/>
+        <Button Text="Add item" 
+                Margin="10" 
+                Command="{Binding AddItemCommand}"
+                IsVisible="{Binding IsLocation}"/>
+        
+        <Image Source="{Binding ItemPhotoSource}"
+               Aspect="AspectFill"
+               HeightRequest="300"
+               WidthRequest="300"
+               IsVisible="{Binding IsItem}"/>
+    </VerticalStackLayout>
+</toolkit:Popup>

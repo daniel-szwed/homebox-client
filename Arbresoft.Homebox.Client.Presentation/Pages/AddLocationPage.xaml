@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+             x:Class="Arbresoft.Homebox.Client.Presentation.Pages.AddLocationPage"
+             x:DataType="vm:AddLocationPageViewModel">
+       <ContentPage.Content>
+        <StackLayout Padding="20">
+               <!-- Label for the setting name -->
+               <Label Text="Parent Id:"
+                      FontSize="Large"
+                      HorizontalOptions="Center" />
+
+               <!-- Text Field (Entry) to bind to the ViewModel property -->
+               <Entry x:Name="ParentId"
+                      Placeholder="Enter location Id"
+                      ClearButtonVisibility="WhileEditing"
+                      Text="{Binding ParentId, Mode=TwoWay}" />
+               <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+
+               
+               <!-- Label for the setting name -->
+            <Label Text="Location Name:"
+                   FontSize="Large"
+                   HorizontalOptions="Center" />
+
+            <!-- Text Field (Entry) to bind to the ViewModel property -->
+            <Entry Placeholder="Enter location name"
+                   ClearButtonVisibility="WhileEditing"
+                   Text="{Binding Path=LocationName, Mode=TwoWay}" />
+            <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+            
+            <Label Text="Location Description:"
+                   FontSize="Large"
+                   HorizontalOptions="Center" />
+
+            <!-- Text Field (Entry) to bind to the ViewModel property -->
+            <Entry Placeholder="Enter location description"
+                   ClearButtonVisibility="WhileEditing"
+                   Text="{Binding Path=LocationDescription, Mode=TwoWay}" />
+            <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+        
+
+            <Button 
+                x:Name="Submit"
+                Text="Submit"
+                SemanticProperties.Hint="Counts the number of times you click"
+                Command="{Binding SubmitCommand}"
+                HorizontalOptions="Center" />
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

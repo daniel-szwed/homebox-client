@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+             x:Class="Arbresoft.Homebox.Client.Presentation.Pages.SettingsPage"
+             x:DataType="viewModels:SettingsViewModel">
+    <ContentPage.Content>
+        
+        <StackLayout Padding="20">
+            <!-- Label for the setting name -->
+            <Label Text="Api Url:"
+                   FontSize="Large"
+                   HorizontalOptions="Center" />
+
+            <!-- Text Field (Entry) to bind to the ViewModel property -->
+            <Entry Placeholder="Enter setting value"
+                   ClearButtonVisibility="WhileEditing"
+                   Text="{Binding Path=Settings.ApiUrl, Mode=TwoWay}" />
+                   <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+            
+            <Label Text="UserName:"
+                   FontSize="Large"
+                   HorizontalOptions="Center" />
+
+            <!-- Text Field (Entry) to bind to the ViewModel property -->
+            <Entry Placeholder="Enter your username"
+                   ClearButtonVisibility="WhileEditing"
+                   Text="{Binding Path=Settings.UserName, Mode=TwoWay}" />
+            <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+            
+            <Label Text="Password:"
+                   FontSize="Large"
+                   HorizontalOptions="Center" />
+
+            <!-- Text Field (Entry) to bind to the ViewModel property -->
+            <Entry Placeholder=""
+                   IsPassword="true"
+                   
+                   ClearButtonVisibility="WhileEditing"
+                   Text="{Binding Path=Settings.Password, Mode=TwoWay}" />
+            <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+
+            <Button 
+                x:Name="SaveBtn"
+                Text="Save"
+                SemanticProperties.Hint="Counts the number of times you click"
+                Command="{Binding SaveChangesCommand}"
+                HorizontalOptions="Center" />
+        </StackLayout>
+        
+    </ContentPage.Content>
+</ContentPage>

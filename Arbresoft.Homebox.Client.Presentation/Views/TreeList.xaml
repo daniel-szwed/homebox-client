@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             xmlns:views="clr-namespace:Arbresoft.Homebox.Client.Presentation.Views"
+             xmlns:viewModels="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+             x:Class="Arbresoft.Homebox.Client.Presentation.Views.TreeList"
+             x:DataType="viewModels:TreeListViewModel">
+    <toolkit:Expander 
+        IsExpanded="{Binding IsExpanded}" 
+        ExpandedChanged="OnExpandedChanged">
+        <toolkit:Expander.Header>
+            <StackLayout Orientation="Horizontal">
+                <Image Source="{Binding ExpandIcon}" WidthRequest="24" HeightRequest="24"/>
+                <Image Source="{Binding Icon}" WidthRequest="24" HeightRequest="24"/>
+                <Button Text="{Binding Name}"
+                        TextColor="Black"    
+                        BackgroundColor="Transparent"
+                        FontSize="21"
+                        Padding="0"
+                        Command="{Binding ShowPopupCommand}">
+                    
+                </Button>
+            </StackLayout>
+        </toolkit:Expander.Header>
+        <toolkit:Expander.Content>
+            <StackLayout BindableLayout.ItemsSource="{Binding Children}"
+                         Orientation="Vertical">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate>
+                        <views:TreeList Padding="10,3,0,3"/>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </StackLayout>
+        </toolkit:Expander.Content>
+    </toolkit:Expander>
+</ContentView>

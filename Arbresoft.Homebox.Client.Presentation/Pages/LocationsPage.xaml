@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:views="clr-namespace:Arbresoft.Homebox.Client.Presentation.Views"
+             xmlns:viewModels="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+             x:Class="Arbresoft.Homebox.Client.Presentation.Pages.LocationsPage"
+             x:DataType="viewModels:LocationsPageViewModel"
+             BackgroundColor="Azure">
+    <ContentPage.Content>
+        <ScrollView>
+            <Grid>
+                <ActivityIndicator 
+                    ScaleX="2"
+                    ScaleY="2"
+                    IsRunning="True" 
+                    IsVisible="{Binding IsLoading}"
+                    Color="DarkViolet"/>
+            
+                <StackLayout BindableLayout.ItemsSource="{Binding Nodes}"
+                             Orientation="Vertical">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <views:TreeList Padding="0,3,0,3"/>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </StackLayout>
+            </Grid>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

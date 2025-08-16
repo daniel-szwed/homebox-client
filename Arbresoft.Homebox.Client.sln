@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31611.283
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Arbresoft.Homebox.Client.Presentation", "Arbresoft.Homebox.Client.Presentation\Arbresoft.Homebox.Client.Presentation.csproj", "{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arbresoft.Homebox.Client.Infrastructure", "Arbresoft.Homebox.Client.Infrastructure\Arbresoft.Homebox.Client.Infrastructure.csproj", "{46490AF9-6805-4694-8DF6-E97D68F71333}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arbresoft.Homebox.Client.Application", "Arbresoft.Homebox.Client.Application\Arbresoft.Homebox.Client.Application.csproj", "{569FA489-9C46-4645-9B98-93AF1161524B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arbresoft.Homebox.Client.Domain", "Arbresoft.Homebox.Client.Domain\Arbresoft.Homebox.Client.Domain.csproj", "{40EDAB4A-91C3-438D-B72D-158BB4C3B139}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E995D1A0-6ED3-4FC6-8228-3A92C7D68AD4}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{46490AF9-6805-4694-8DF6-E97D68F71333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46490AF9-6805-4694-8DF6-E97D68F71333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46490AF9-6805-4694-8DF6-E97D68F71333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46490AF9-6805-4694-8DF6-E97D68F71333}.Release|Any CPU.Build.0 = Release|Any CPU
+		{569FA489-9C46-4645-9B98-93AF1161524B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{569FA489-9C46-4645-9B98-93AF1161524B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{569FA489-9C46-4645-9B98-93AF1161524B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{569FA489-9C46-4645-9B98-93AF1161524B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40EDAB4A-91C3-438D-B72D-158BB4C3B139}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40EDAB4A-91C3-438D-B72D-158BB4C3B139}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40EDAB4A-91C3-438D-B72D-158BB4C3B139}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40EDAB4A-91C3-438D-B72D-158BB4C3B139}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61F7FB11-1E47-470C-91E2-47F8143E1572}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:Arbresoft.Homebox.Client.Presentation.ViewModels"
+             x:Class="Arbresoft.Homebox.Client.Presentation.Pages.AddItemPage"
+             x:DataType="viewModels:AddItemPageViewModel">
+    <ContentPage.Content>
+           <Grid>
+                  <ActivityIndicator 
+                         ScaleX="2"
+                         ScaleY="2"
+                         IsRunning="True" 
+                         IsVisible="{Binding IsLoading}"
+                         Color="DarkViolet"/>
+                  <StackLayout Padding="20">
+                         <!-- Label for the setting name -->
+                         <Label Text="Parent Id:"
+                                FontSize="Large"
+                                HorizontalOptions="Center" />
+
+                         <!-- Text Field (Entry) to bind to the ViewModel property -->
+                         <Entry x:Name="ParentId"
+                                Placeholder="Enter location Id"
+                                ClearButtonVisibility="WhileEditing"
+                                Text="{Binding ParentId, Mode=TwoWay}" />
+                         <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+
+               
+                         <!-- Label for the setting name -->
+                         <Label Text="Item Name:"
+                                FontSize="Large"
+                                HorizontalOptions="Center" />
+
+                         <!-- Text Field (Entry) to bind to the ViewModel property -->
+                         <Entry Placeholder="Enter location name"
+                                ClearButtonVisibility="WhileEditing"
+                                Text="{Binding Path=ItemName, Mode=TwoWay}" />
+                         <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+            
+                         <Label Text="Item Description:"
+                                FontSize="Large"
+                                HorizontalOptions="Center" />
+
+                         <!-- Text Field (Entry) to bind to the ViewModel property -->
+                         <Entry Placeholder="Enter location description"
+                                ClearButtonVisibility="WhileEditing"
+                                Text="{Binding Path=ItemDescription, Mode=TwoWay}" />
+                         <!-- Text="{Binding Settings.ApiUrl, Mode=TwoWay}" /> -->
+
+                         <Button 
+                                x:Name="Submit"
+                                Text="Submit"
+                                SemanticProperties.Hint="Counts the number of times you click"
+                                Command="{Binding SubmitCommand}"
+                                HorizontalOptions="Center" />
+                  </StackLayout>
+           </Grid>
+    </ContentPage.Content>
+</ContentPage>
